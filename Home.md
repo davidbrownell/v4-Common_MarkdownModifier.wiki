@@ -6,6 +6,7 @@
       "coffee": "A hot drink.",
       "milk": "A cold drink.",
       "water": "A drive that is either hot or cold.",
+      "another": "Another drink."
     }
   )
 ]]] -->
