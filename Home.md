@@ -10,14 +10,6 @@ Welcome to the v4-Common_MarkdownModifier wiki!
 <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.1.1.1.2 <a href="#seven">Seven</a></div>
 <!-- [[[end]]] -->
 
-# One
-# Two
-## Three
-### Four
-#### Five
-##### Six
-##### Seven
-
 <!-- [[[
   DefinitionList(
     {
@@ -36,5 +28,17 @@ Welcome to the v4-Common_MarkdownModifier wiki!
 </p>
 <!-- [[[end]]] -->
 
+
+# One
+# Two
+## Three
+### Four
+#### Five
+##### Six
+##### Seven
+
+
 This is a <a href="#foo" data-definition-list-link=1>foo</a>.
+This is a collection of foos.
 This is a <a href="#bar" data-definition-list-link=1>bar</a>.
+This is a collection of bars.
