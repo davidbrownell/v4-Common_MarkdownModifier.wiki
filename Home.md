@@ -1,5 +1,7 @@
 Welcome to the v4-Common_MarkdownModifier wiki!
 
+---
+
 <!-- [[[TableOfContents()]]] -->
 <div>1 <a href="#one">One</a></div>
 <div>2 <a href="#two">Two</a></div>
@@ -9,6 +11,8 @@ Welcome to the v4-Common_MarkdownModifier wiki!
 <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.1.1.1.1 <a href="#six">Six</a></div>
 <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.1.1.1.2 <a href="#seven">Seven</a></div>
 <!-- [[[end]]] -->
+
+---
 
 <!-- [[[
   DefinitionList(
@@ -37,8 +41,8 @@ Welcome to the v4-Common_MarkdownModifier wiki!
 ##### Six
 ##### Seven
 
-
-This is a <a href="#foo" data-definition-list-link=1>foo</a>.
-This is a collection of <a href="#foo" data-definition-list-link=1>foos</a>.
-This is a <a href="#bar" data-definition-list-link=1>bar</a>.
-This is a collection of <a href="#bar" data-definition-list-link=1>bars</a>.
+---
+- This is a <a href="#foo" data-definition-list-link=1>foo</a>.
+- This is a collection of <a href="#foo" data-definition-list-link=1>foos</a>.
+- This is a <a href="#bar" data-definition-list-link=1>bar</a>.
+- This is a collection of <a href="#bar" data-definition-list-link=1>bars</a>.
