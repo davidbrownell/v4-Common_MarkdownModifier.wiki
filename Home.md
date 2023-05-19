@@ -1,13 +1,11 @@
 <!-- [[[
   DefinitionList(
     {
-      "coffee":
-  "A hot drink.",
-"milk":
-  "A cold drink.",
-"water":
-  "A drive that is either hot or cold.",
-}
+      "coffee": "A hot drink.",
+      "milk": "A cold drink.",
+      "water": "A drive that is either hot or cold.",
+    }
+  )
 ]]] -->
 <!-- [[[end]]] -->
 
