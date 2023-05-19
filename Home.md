@@ -26,7 +26,15 @@ Welcome to the v4-Common_MarkdownModifier wiki!
     },
   )
 ]]] -->
+<p>
+  <div><i><a id="foo">foo</a></i></div>
+  <div>&nbsp;&nbsp;A <a href="#foo" data-definition-list-link=1>Foo</a>.</div>
+</p>
+<p>
+  <div><i><a id="bar">bar</a></i></div>
+  <div>&nbsp;&nbsp;A <a href="#bar" data-definition-list-link=1>Bar</a>.</div>
+</p>
 <!-- [[[end]]] -->
 
-This is a foo.
-This is a bar.
+This is a <a href="#foo" data-definition-list-link=1>foo</a>.
+This is a <a href="#bar" data-definition-list-link=1>bar</a>.
