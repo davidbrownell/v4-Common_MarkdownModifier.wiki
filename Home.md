@@ -22,6 +22,10 @@
   <div><i><a id="water">water</a></i></div>
   <div>&nbsp;&nbsp;A drive that is either hot or cold.</div>
 </p>
+<p>
+  <div><i><a id="another">another</a></i></div>
+  <div>&nbsp;&nbsp;<a href="#another" data-definition-list-link=1>Another</a> drink.</div>
+</p>
 <!-- [[[end]]] -->
 
 It would be nice if the word "<a href="#coffee" data-definition-list-link=1>coffee</a>" was decorated with a link back to its definition.
