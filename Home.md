@@ -37,6 +37,10 @@ Welcome to the v4-Common_MarkdownModifier wiki!
   <div><i><a id="baz">baz</a></i></div>
   <div>&nbsp;&nbsp;This is the <a href="#baz" data-definition-list-link=1>baz</a> test.</div>
 </p>
+<p>
+  <div><i><a id="car">car</a></i></div>
+  <div>&nbsp;&nbsp;An automobile.</div>
+</p>
 <!-- [[[end]]] -->
 
 
@@ -55,4 +59,4 @@ Welcome to the v4-Common_MarkdownModifier wiki!
 - This is a <a href="#bar" data-definition-list-link=1>bar</a>.
 - This is a collection of <a href="#bar" data-definition-list-link=1>bars</a>.
 - <a href="#baz" data-definition-list-link=1>baz</a>, bazzes, bazzed
-- car, Cars, Carded
+- <a href="#car" data-definition-list-link=1>car</a>, <a href="#car" data-definition-list-link=1>Cars</a>, Carded
