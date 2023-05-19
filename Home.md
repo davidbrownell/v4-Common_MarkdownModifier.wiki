@@ -21,6 +21,7 @@ Welcome to the v4-Common_MarkdownModifier wiki!
       "foo": "A Foo.",
       "bar": "A Bar.",
       "baz": "This is the baz test.",
+      "car": "An automobile.",
     },
   )
 ]]] -->
@@ -54,3 +55,4 @@ Welcome to the v4-Common_MarkdownModifier wiki!
 - This is a <a href="#bar" data-definition-list-link=1>bar</a>.
 - This is a collection of <a href="#bar" data-definition-list-link=1>bars</a>.
 - <a href="#baz" data-definition-list-link=1>baz</a>, bazzes, bazzed
+- car, Cars, Carded
