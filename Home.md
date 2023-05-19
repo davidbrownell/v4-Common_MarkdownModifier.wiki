@@ -32,6 +32,10 @@ Welcome to the v4-Common_MarkdownModifier wiki!
   <div><i><a id="bar">bar</a></i></div>
   <div>&nbsp;&nbsp;A <a href="#bar" data-definition-list-link=1>Bar</a>.</div>
 </p>
+<p>
+  <div><i><a id="baz">baz</a></i></div>
+  <div>&nbsp;&nbsp;This is the <a href="#baz" data-definition-list-link=1>baz</a> test.</div>
+</p>
 <!-- [[[end]]] -->
 
 
@@ -49,4 +53,4 @@ Welcome to the v4-Common_MarkdownModifier wiki!
 - This is a collection of <a href="#foo" data-definition-list-link=1>foos</a>.
 - This is a <a href="#bar" data-definition-list-link=1>bar</a>.
 - This is a collection of <a href="#bar" data-definition-list-link=1>bars</a>.
-- baz, bazzes, bazzed
+- <a href="#baz" data-definition-list-link=1>baz</a>, bazzes, bazzed
