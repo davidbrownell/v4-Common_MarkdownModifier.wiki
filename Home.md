@@ -17,3 +17,16 @@ Welcome to the v4-Common_MarkdownModifier wiki!
 #### Five
 ##### Six
 ##### Seven
+
+<!-- [[[
+  DefinitionList(
+    {
+      "foo": "A Foo.",
+      "bar": "A Bar.",
+    },
+  )
+]]] -->
+<!-- [[[end]]] -->
+
+This is a foo.
+This is a bar.
