@@ -7,9 +7,21 @@
     }
   )
 ]]] -->
+<p>
+  <div><i><a id="coffee">coffee</a></i></div>
+  <div>&nbsp;&nbsp;A hot drink.</div>
+</p>
+<p>
+  <div><i><a id="milk">milk</a></i></div>
+  <div>&nbsp;&nbsp;A cold drink.</div>
+</p>
+<p>
+  <div><i><a id="water">water</a></i></div>
+  <div>&nbsp;&nbsp;A drive that is either hot or cold.</div>
+</p>
 <!-- [[[end]]] -->
 
-It would be nice if the word "coffee" was decorated with a link back to its definition.
+It would be nice if the word "<a href="#coffee" data-definition-list-link=1>coffee</a>" was decorated with a link back to its definition.
 
 
 
