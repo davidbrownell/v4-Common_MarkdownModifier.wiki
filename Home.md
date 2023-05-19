@@ -1,3 +1,17 @@
+<!-- [[[
+  DefinitionList(
+    {
+      "coffee":
+  "A hot drink.",
+"milk":
+  "A cold drink.",
+"water":
+  "A drive that is either hot or cold.",
+}
+]]] -->
+<!-- [[[end]]] -->
+
+It would be nice if the word "coffee" was decorated with a link back to its definition.
 
 
 
