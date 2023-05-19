@@ -20,6 +20,7 @@ Welcome to the v4-Common_MarkdownModifier wiki!
     {
       "foo": "A Foo.",
       "bar": "A Bar.",
+      "baz": "This is the baz test.",
     },
   )
 ]]] -->
@@ -48,3 +49,4 @@ Welcome to the v4-Common_MarkdownModifier wiki!
 - This is a collection of <a href="#foo" data-definition-list-link=1>foos</a>.
 - This is a <a href="#bar" data-definition-list-link=1>bar</a>.
 - This is a collection of <a href="#bar" data-definition-list-link=1>bars</a>.
+- baz, bazzes, bazzed
